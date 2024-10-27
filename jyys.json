@@ -17,52 +17,7 @@
       "api": "./lib/apiv402drpy2.min.js",
       "ext": "./lib/changmeng.js"
     }, 
- 		{
-			"key": "hipy_js_六月听书[听]",
-			"name": "♏️六月听书[听]",
-			"type": 3,
-			"api": "./drpylib/drpy2.min.js",
-			"searchable": 1,
-			"quickSearch": 1,
-			"filterable": 1,
-			"order_num": 0,
-			"ext": "./六月听书[听].js"
-		}, 
-		{
-			"key": "hip_275月听书[听]",
-			"name": "♍️275听书",
-			"type": 3,
-			"api": "./drpylib/drpy2.min.js",
-			
-			"searchable": 1,
-			"quickSearch": 1,
-			"filterable": 1,
-			"order_num": 0,
-			"ext": "./i275听书[听].js"
-		}, 
-		{
-			"key": "hip_有月听书[听]",
-			"name": "♑️有声听书",
-			"type": 3,
-		"api": "./drpylib/drpy2.min.js",
-			"searchable": 1,
-			"quickSearch": 1,
-			"filterable": 1,
-			"order_num": 0,
-				"ext": "./有声小说吧.js"
-		},       		
-		    
-    		{
-			"key": "hipy_js_酷我听书[听]",
-			"name": "♐️ 酷我听书[听]",
-			"type": 3,
-			"api": "./drpylib/drpy2.min.js",
-			"searchable": 1,
-			"quickSearch": 1,
-			"filterable": 1,
-			"order_num": 0,
-			"ext": "./酷我听书[听].js"
-		},
+ 	
 
     
        {
