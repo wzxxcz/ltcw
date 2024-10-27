@@ -715,11 +715,11 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "./lib/爱你短剧.json",
+            "ext": "./lib/al.json",
             "jar": "./xyqxbpq.jar"
         },       
- {"key": "js_短剧天堂","name": "🏖短剧┃天堂","type": 3,"api": "https://6651.kstore.space/liba/apiv999drpy2.min.js","searchable": 1,"quickSearch": 1,"filterable": 1,"ext": "./lib/短剧天堂.js"},			
-{"key": "hipy_js_黑木耳资源[资]","name": "🥥木耳┃资源","type": 3,"api": "https://6651.kstore.space/liba/apiv999drpy2.min.js","searchable": 1,"quickSearch": 1,"filterable": 1,"order_num": 0,"ext": "./lib/黑木耳资源[资].js"},
+ {"key": "js_短剧天堂","name": "🏖短剧┃天堂","type": 3,"api": "https://6651.kstore.space/liba/apiv999drpy2.min.js","searchable": 1,"quickSearch": 1,"filterable": 1,"ext": "./lib/djtt.js"},			
+{"key": "hipy_js_黑木耳资源[资]","name": "🥥木耳┃资源","type": 3,"api": "https://6651.kstore.space/liba/apiv999drpy2.min.js","searchable": 1,"quickSearch": 1,"filterable": 1,"order_num": 0,"ext": "./lib/hei.js"},
    		                     		                     
 {"key":"Auete","name":"🏝奥特┃无广","type": 3,"api":"csp_Auete","timeout":15,"searchable":1,"quickSearch":1,"changeable":1,"ext":"https://auete.pro/"}, 
 {"key":"新6V","name":"🧲新6V┃磁力","type":3,"api":"csp_SixV","searchable":1,"quickSearch":1,"changeable":0,"ext": "https://www.xb6v.com/"},
