@@ -14,7 +14,7 @@
       "filterable": 0,
       "ext": "./lib/zb.json"
     },
-    {"key":"Alist","name":"💃小雅网盘","type":3,"api":"csp_AList","searchable":1,"quickSearch":1,"filterable":1,"changeable":0,"ext": "./lib/xiaohu.json"},
+    {"key":"Alist","name":"💃小雅┃网盘","type":3,"api":"csp_AList","searchable":1,"quickSearch":1,"filterable":1,"changeable":0,"ext": "./lib/xiaohu.json"},
     
     {
         "key": "ngnmyd",
@@ -86,7 +86,7 @@
 			"ext": "./js/guoguo.js"
 		},	
 		
-{"key":"你的六趣网盘","name":"🍑你的六趣┃网盘","type":3,"api":"csp_Wobg","jar":"https://jk.123zy.cool/jar/danmu.jar","searchable":1,"quickSearch":1,"filterable":1,"changeable":1,"ext":{"token":"http://127.0.0.1:9978/file/TVBox/token.txt","cookie":"http://127.0.0.1:9978/file/TVBox/quark.txt","uc_cookie":"http://127.0.0.1:9978/file/TVBox/uc.txt","site":"https://wp.0v.fit","danmu":true}},				
+{"key":"你的六趣网盘","name":"🍑六趣┃网盘","type":3,"api":"csp_Wobg","jar":"https://jk.123zy.cool/jar/danmu.jar","searchable":1,"quickSearch":1,"filterable":1,"changeable":1,"ext":{"token":"http://127.0.0.1:9978/file/TVBox/token.txt","cookie":"http://127.0.0.1:9978/file/TVBox/quark.txt","uc_cookie":"http://127.0.0.1:9978/file/TVBox/uc.txt","site":"https://wp.0v.fit","danmu":true}},				
 		
    {
 			"key": "hipy_js_网飞猫[优]",
