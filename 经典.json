@@ -291,7 +291,17 @@
 }
         },      
         
-        
+        {
+            "key": "哈哈(3)",
+            "name": "🦊茶杯狐┃APP",
+            "type": 3,
+            "api":"csp_XBPQ",
+            "jar":"./xyqxbpq.jar",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext":"./茶杯狐APP.json"
+                    },        
             {
             "key": "木瓜影视",
             "name": "🍈木瓜┃影视",
