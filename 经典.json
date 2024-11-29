@@ -99,6 +99,32 @@
 			"ext": "./js/wfm.js"
 		},
         {
+            "key": "✨纵横|影视✨",
+            "name": "🍓纵横┃影视",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "jar": "./xyqxbpq.jar",
+            "ext": {
+                "请求头": "User-Agent$MOBILE_UA",
+                "编码": "UTF-8",
+                "主页url": "https://www.tonglicable.com",
+                "数组": "pic-img\"&&</a>",
+                "链接": "href=\"&&\"",
+                "图片": "data-original=\"&&\"",
+                "标题": "title=\"&&\"",
+                "副标题": "✨+titles\">&&</",
+                "线路数组": "\"bt\">&&/a>",
+                "线路标题": "✨乐哥推荐✨+>&&<",
+                "播放数组": "id=\"con_playlist&&</ul>",
+                "播放列表": "<a&&a>",
+                "播放链接": "href=\"&&\"",
+                "播放标题": "✨乐哥甄选✨+>&&</",
+                "简介": "✨指间的黑客为您介绍剧情✨+简介：&&</p>",
+                "分类url": "https://www.tonglicable.com/show/{cateId}-{area}-{by}-{class}--{letter}---{catePg}---{year}.html",
+                "分类": "电影$dianying#电视剧$dianshiju#综艺$zongyi#动漫$dongman#短剧$wenduan"
+            }
+        },   
+        {
             "key": "Y3电影",
             "name": "🇾Y3┃电影",
             "type": 3,
