@@ -56,7 +56,7 @@
 		
 {
 			"key": "hipy_js_ytgz4k",
-			"name": "🌐瓜子4k",
+			"name": "🌐瓜子┃4k",
 			"type": 3,
 			"api": "./libs/drpy2.min.js",
 			"searchable": 1,
@@ -66,7 +66,7 @@
 		},	
 {
 			"key": "hipy_js_eytgz4k",
-			"name": "🅿️瓜子高清短剧",
+			"name": "🅿️瓜子┃短剧",
 			"type": 3,
 			"api": "./libs/drpy2.min.js",
 			"searchable": 1,
@@ -77,7 +77,7 @@
 		
 {
 			"key": "hipy_js_gg4k",
-			"name": "🍓果果4k",
+			"name": "🍓果果┃4k",
 			"type": 3,
 			"api": "./libs/drpy2.min.js",
 			"searchable": 1,
@@ -90,7 +90,7 @@
 		
    {
 			"key": "hipy_js_网飞猫[优]",
-			"name": "🐭网飞猫",
+			"name": "🐭网飞┃猫",
 			"type": 3,
 			"api": "./libs/drpy2.min.js",
 			"searchable": 1,
