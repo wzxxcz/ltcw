@@ -393,8 +393,7 @@
         {"key":"348影视","name":"😄开心┃影视","type":3,"api":"csp_XBPQ",
         "jar":"./xyqxbpq.jar",
         "searchable":1,"quickSearch":1,"filterable":1,"ext":"./348.json"},
-        
-          {"key":"T4-黑狐","name":"🐻黑狐┃影视","type":4,"api":"https://catbox.n13.club/t6/heihu.php"},  
+       
             
                 {
                     "key": "一起看呀吧",
