@@ -14,7 +14,7 @@
       "filterable": 0,
       "ext": "./lib/zb.json"
     },
-
+    {"key":"Alist","name":"💃小雅网盘","type":3,"api":"csp_AList","searchable":1,"quickSearch":1,"filterable":1,"changeable":0,"ext": "./lib/xiaohu.json"},
     
     {
         "key": "ngnmyd",
