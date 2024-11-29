@@ -426,7 +426,7 @@
       "key": "畅梦",
       "name": "🍫畅梦┃秒播",
       "type": 3,
-      "api": "./lib/apiv43apiv402drpy2.min.js",
+      "api": "./lib/apiv402drpy2.min.js",
       "ext": "./lib/changmeng.js"
     }, 
 {
