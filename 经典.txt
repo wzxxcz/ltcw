@@ -1,4 +1,4 @@
-﻿{
+{
 "spider":"./lib/fan.txt;md5;118bca13418f13c45c5c237ac93c2f07",
 "wallpaper":"https://深色壁纸.xxooo.cf/",
 
@@ -31,16 +31,7 @@
   {"key":"南瓜","name":"🎃南瓜┃多线","type":3,"api":"csp_NanGua","playerType":2,"searchable":1,"quickSearch":1,"changeable":1},
   
 
-{
-			"key": "hi1py_js_yt4k",
-			"name": "🍳影探┃4k",
-			"type": 3,
-			"api": "./libs/drpy2.min.js",
-			"searchable": 1,
-			"quickSearch": 1,
-			"filterable": 1,
-			"ext": "./js/影探.js"
-		},
+
         {
             "key": "鬼片之家",
             "name": "🧛鬼片┃影视",
@@ -74,9 +65,7 @@
 			"filterable": 1,
 			"ext": "./js/瓜子影视.js"
 		},	
-{"key":"csp_Qiyou","name":"🦌奇优┃影视","type":3,"api":"csp_Qiyou",
- "jar": "./Yoursmile.jar",
-"searchable":1,"quickSearch":1,"filterable":1},        
+    
     
 {"key":"csp_Jpys","name":"🥇金牌┃看看","type":3,"api":"csp_Jpys",
  "jar": "./Yoursmile.jar",
@@ -87,15 +76,11 @@
 {"key":"csp_ReBo","name":"☀️热播┃电影","type":3,"api":"csp_ReBo",
  "jar": "./Yoursmile.jar",
 "searchable":1,"quickSearch":1,"filterable":1},
-{"key":"csp_LiteApple","name":"🍎小苹┃果","type":3,"api":"csp_LiteApple",
- "jar": "./Yoursmile.jar",
-"searchable":1,"quickSearch":1,"filterable":1,"changeable":1},
+
 {"key":"瓜子","name":"🍉瓜子┃视频","type":3,"api":"csp_Gz360",
  "jar": "./Yoursmile.jar",
 "searchable":1,"quickSearch":1,"filterable":1},
-{"key":"农民","name":"👩‍🌾农民┃视频","type":3,"api":"csp_Nongm",
- "jar": "./Yoursmile.jar",
-"searchable":1,"quickSearch":1,"filterable":1},
+
 {"key":"csp_AppRZ","name":"🕵忍者┃视频","type":3,"playerType":"2",
  "jar": "./Yoursmile.jar",
 "api":"csp_AppRZ","searchable":1,"quickSearch":1,"filterable":1,"ext":"http://rzys.xyz/"},
@@ -125,29 +110,8 @@
 "searchable":1,"quickSearch":1,"filterable":1,"ext":"https://auete.com/"},    
 				
 		
-{
-			"key": "hipy_js_gg4k",
-			"name": "🍓果果┃4k",
-			"type": 3,
-			"api": "./libs/drpy2.min.js",
-			"searchable": 1,
-			"quickSearch": 1,
-			"filterable": 1,
-			"ext": "./js/guoguo.js"
-		},	
-		
-{"key":"你的六趣网盘","name":"🍑六趣┃网盘","type":3,"api":"csp_Wobg","jar":"https://jk.123zy.cool/jar/danmu.jar","searchable":1,"quickSearch":1,"filterable":1,"changeable":1,"ext":{"token":"http://127.0.0.1:9978/file/TVBox/token.txt","cookie":"http://127.0.0.1:9978/file/TVBox/quark.txt","uc_cookie":"http://127.0.0.1:9978/file/TVBox/uc.txt","site":"https://wp.0v.fit","danmu":true}},				
-		
-   {
-			"key": "hipy_js_网飞猫[优]",
-			"name": "🐭网飞┃猫",
-			"type": 3,
-			"api": "./libs/drpy2.min.js",
-			"searchable": 1,
-			"quickSearch": 1,
-			"filterable": 1,
-			"ext": "./js/wfm.js"
-		},
+
+	
         {
             "key": "✨纵横|影视✨",
             "name": "🍓纵横┃影视",
