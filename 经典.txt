@@ -67,48 +67,12 @@
 		},	
     
     
-{"key":"csp_Jpys","name":"🥇金牌┃看看","type":3,"api":"csp_Jpys",
- "jar": "./Yoursmile.jar",
-"playerType":2,"searchable":1,"quickSearch":1,"changeable":1},
-{"key":"csp_TianTian","name":"🦉天天┃影院","type":3,"api":"csp_TianTian",
- "jar": "./Yoursmile.jar",
-"searchable":1,"quickSearch":1,"filterable":1},
-{"key":"csp_ReBo","name":"☀️热播┃电影","type":3,"api":"csp_ReBo",
- "jar": "./Yoursmile.jar",
-"searchable":1,"quickSearch":1,"filterable":1},
 
 {"key":"瓜子","name":"🍉瓜子┃视频","type":3,"api":"csp_Gz360",
  "jar": "./Yoursmile.jar",
 "searchable":1,"quickSearch":1,"filterable":1},
 
-{"key":"csp_AppRZ","name":"🕵忍者┃视频","type":3,"playerType":"2",
- "jar": "./Yoursmile.jar",
-"api":"csp_AppRZ","searchable":1,"quickSearch":1,"filterable":1,"ext":"http://rzys.xyz/"},
 
-
-{"key":"csp_SaoHuo","name":"🔥骚火┃视频","type":3,"api":"csp_SaoHuo",
- "jar": "./Yoursmile.jar",
-"playerType":2,"searchable":1,"quickSearch":1,"filterable":1},
-
-{"key":"csp_Tvyb","name":"☁️TVB云┃播","type":3,"api":"csp_Tvyb",
- "jar": "./Yoursmile.jar",
-"playerType":2,"searchable":1,"quickSearch":1,"filterable":1,"ext":"http://www.tvyun01.com/"},
-{"key":"csp_Jiaozi","name":"🥣饺子┃影视","type":3,"api":"csp_Jiaozi",
- "jar": "./Yoursmile.jar",
-"searchable":1,"quickSearch":1,"filterable":1},
-{"key":"csp_DiDuan","name":"📺低端┃影视","type":3,"api":"csp_Ddrk",
- "jar": "./Yoursmile.jar",
-"searchable":1,"quickSearch":1,"filterable":0},
-{"key":"csp_Kuaikan","name":"👀快看┃影视","type":3,"api":"csp_Kuaikan",
- "jar": "./Yoursmile.jar",
-"searchable":1,"quickSearch":1,"filterable":1},
-{"key":"csp_Zxzj","name":"🏚️在线┃影视","type":3,"api":"csp_Zxzj",
- "jar": "./Yoursmile.jar",
-"searchable":1,"quickSearch":1,"changeable":1,"ext":"https://www.zxzjys.com/"},
-{"key":"csp_A1uete","name":"🐼奥特┃影视","type":3,"api":"csp_Auete",
- "jar": "./Yoursmile.jar",
-"searchable":1,"quickSearch":1,"filterable":1,"ext":"https://auete.com/"},    
-				
 		
 
 	
@@ -514,9 +478,6 @@
       "filterable": 1,
       "jar": "./lib/meow.php;md5;9A039F481AC34BE086451AEEFBE71A68"
     },
-{"key":"贱贱","name":"🎬荐片┃影视","type":3,"searchable":1,"quickSearch":1,"changeable":1,"playerType":"1","api":"./lib/apiv461drpy2.min.js",
-"ext":"./lib/jp.js"},
-{"key":"南瓜","name":"🎃南瓜┃多线","type":3,"api":"csp_NanGua","playerType":2,"searchable":1,"quickSearch":1,"changeable":1},
 
        {
             "key": "秒播短剧",
