@@ -31,16 +31,7 @@
   {"key":"南瓜","name":"🎃南瓜┃多线","type":3,"api":"csp_NanGua","playerType":2,"searchable":1,"quickSearch":1,"changeable":1},
   
 
-{
-			"key": "hi1py_js_yt4k",
-			"name": "🍳影探┃4k",
-			"type": 3,
-			"api": "./libs/drpy2.min.js",
-			"searchable": 1,
-			"quickSearch": 1,
-			"filterable": 1,
-			"ext": "./js/影探.js"
-		},
+
         {
             "key": "鬼片之家",
             "name": "🧛鬼片┃影视",
@@ -74,30 +65,7 @@
 			"filterable": 1,
 			"ext": "./js/瓜子影视.js"
 		},					
-		
-{
-			"key": "hipy_js_gg4k",
-			"name": "🍓果果┃4k",
-			"type": 3,
-			"api": "./libs/drpy2.min.js",
-			"searchable": 1,
-			"quickSearch": 1,
-			"filterable": 1,
-			"ext": "./js/guoguo.js"
-		},	
-		
-{"key":"你的六趣网盘","name":"🍑六趣┃网盘","type":3,"api":"csp_Wobg","jar":"https://jk.123zy.cool/jar/danmu.jar","searchable":1,"quickSearch":1,"filterable":1,"changeable":1,"ext":{"token":"http://127.0.0.1:9978/file/TVBox/token.txt","cookie":"http://127.0.0.1:9978/file/TVBox/quark.txt","uc_cookie":"http://127.0.0.1:9978/file/TVBox/uc.txt","site":"https://wp.0v.fit","danmu":true}},				
-		
-   {
-			"key": "hipy_js_网飞猫[优]",
-			"name": "🐭网飞┃猫",
-			"type": 3,
-			"api": "./libs/drpy2.min.js",
-			"searchable": 1,
-			"quickSearch": 1,
-			"filterable": 1,
-			"ext": "./js/wfm.js"
-		},
+	
         {
             "key": "✨纵横|影视✨",
             "name": "🍓纵横┃影视",
@@ -490,19 +458,6 @@
       "api": "./lib/apiv402drpy2.min.js",
       "ext": "./lib/changmeng.js"
     }, 
-{
-      "key": "ngnmyd",
-      "name": "👲农民┃影视",
-      "type": 3,
-      "api": "csp_Nongm",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "./lib/meow.php;md5;9A039F481AC34BE086451AEEFBE71A68"
-    },
-{"key":"贱贱","name":"🎬荐片┃影视","type":3,"searchable":1,"quickSearch":1,"changeable":1,"playerType":"1","api":"./lib/apiv461drpy2.min.js",
-"ext":"./lib/jp.js"},
-{"key":"南瓜","name":"🎃南瓜┃多线","type":3,"api":"csp_NanGua","playerType":2,"searchable":1,"quickSearch":1,"changeable":1},
 
        {
             "key": "秒播短剧",
@@ -514,16 +469,7 @@
             "filterable": 0,
             "jar": "./lib/spider0529.jar"
         },
-      {
-            "key": "龙伊短剧",
-            "name": "🐲龙儿┃短剧",
-            "type": 3,
-            "api": "csp_AppYsV2",
-            "searchable": 0,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "http://apple.xn--kwr743m.top/api.php/app/"
-        },
+      
       {
             "key": "久播短剧",
             "name": "🎯一起看┃短剧",
