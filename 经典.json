@@ -225,7 +225,7 @@
                     },        
                      {
             "key": "旺仔短剧",
-            "name": "🦊旺仔短剧┃APP",
+            "name": "🎯旺仔短剧┃APP",
             "type": 3,
             "api":"csp_XBPQ",
             "jar":"./xyqxbpq.jar",
@@ -248,7 +248,7 @@
         
         {
             "key": "8848",
-            "name": "🦊8848┃APP",
+            "name": "👓8848┃APP",
             "type": 3,
             "api":"csp_XBPQ",
             "jar":"./xyqxbpq.jar",
