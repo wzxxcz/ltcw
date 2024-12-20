@@ -111,35 +111,7 @@
                 "类型": "动作$6#喜剧$7#爱情$8#科幻$9#悬疑$10#战争$11#犯罪$12#惊恐$22#动漫$20#灾难$23#纪录片$21#剧情片$24||国产剧$13#欧美剧$14#热短剧$15#港台$3#泰剧$4#日韩$16#新马$5||国产综艺$31#日韩综艺$32#欧美综艺$33#新马泰综$34#预告片$35||国产动漫$26#日韩动漫$27#欧美动漫$28#其他动漫$29||篮球$37#足球$38#其他$39"
             }
         },
-         {
-            "key": "火狼影视",
-            "name": "🐺火狼┃影视",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "jar": "./lib/xyqxbpq.jar",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": {
-                "请求头": "User-Agent$MOBILE_UA",
-                "编码": "UTF-8",
-                "数组": "class=\"list-pics part-2by3\"&&</a >",
-                "标题": "title=\"&&\"",
-                "图片": "url=&&\"",
-                "副标题": "remarks\">&&</span>",
-                "链接": "href=\"&&\"",
-                "简介": "text-muted pnxs-10px lhxs-30px\"&&</p >",
-                "线路数组": "btns-info rims-info part-eone&&</li>",
-                "线路标题": ">&&<",
-                "播放数组": "play-item&&</ul>",
-                "播放列表": "<a&&/a>[不包含:展开]",
-                "播放标题": ">&&</",
-                "播放链接": "href=\"&&\"",
-                "跳转解析": "data-play=\"&&\"",
-                "分类url": "https://www.huolang.pro/zhao/{cateId}-{area}--{class}-----{catePg}---{year}.html",
-                "分类": "电影$1#电视剧$2#综艺$3#动漫$4#午夜剧场$5#网红短剧$35"
-            }
-        }, 
+         
           {
             "key": "短剧网",
             "name": "🩳短剧┃网网",
@@ -233,81 +205,7 @@
             }
             
         },
-  {
-            "key": "9394影视",
-            "name": "9⃣9394影视",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "jar": "./lib/xyqxbpq.jar",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": {
-    "作者": "年少轻狂",
-    "站名": "",
-    "请求头": "User-Agent$MOBILE_UA",
-    "编码": "UTF-8",
-    "图片代理": "0",
-    "主页url": "http://www.dy9394.top/",
-    "首页": "120",
-    "起始页": "1",
-    "分类url": "http://www.dy9394.top/index.php/vod/show/area/{area}/by/{by}/class/{class}/id/{cateId}/lang/{lang}/letter/{letter}/page/{catePg}/year/{year}.html;mrcd0",
-    "分类": "电影$1#电视剧$2#动漫$3#综艺$4",
-    "分类值": "1&2&3&4",
-    "二次截取": "",
-    "数组": "module-item-pic\">&&module-item",
-    "标题": "title=\"&&\"",
-    "图片": "data-src=\"&&\"",
-    "副标题": "module-item-text\">&&</div>",
-    "链接": "href=\"&&\"",
-    "影片年代": "year/*.html\">&&</a>",
-    "影片地区": "area/*.html\">&&</div>",
-    "影片类型": "class/*.html\">&&</a>",
-    "状态": "更新：&&</div>",
-    "导演": "导演：&&</div>",
-    "主演": "主演：&&</div>",
-    "简介": "👶+content vod_content\">&&</span>",
-    "线路二次截取": "",
-    "线路数组": "module-tab-item tab-item&&/small>",
-    "线路标题": "👶+>&&</span>+【共+<small>&&<+集】",
-    "播放二次截取": "",
-    "播放数组": "id=\"sort-item&&</div>",
-    "播放列表": "<a&&/a>",
-    "播放标题": ">&&</span>",
-    "播放链接": "href=\"&&\"",
-    "解析": "",
-    "直接播放": "0",
-    "播放请求头": "",
-    "嗅探词": ".mp4#.m3u8",
-    "过滤词": "",
-    "跳转播放链接": "var player_*url\":\"&&\"",
-    "跳转解析": "",
-    "搜索请求头": "User-Agent$MOBILE_UA",
-    "搜索url": "http://www.dy9394.top/index.php/vod/search/page/{pg}/wd/{wd}.html",
-    "搜索模式": "1",
-    "搜索后缀": "",
-    "搜索二次截取": "",
-    "搜索数组": "module-item-pic\">&&module-search-item",
-    "搜索标题": "title=\"&&\"",
-    "搜索图片": "data-src=\"&&\"",
-    "搜索副标题": "title=\"*>&&<",
-    "搜索链接": "href=\"&&\"",
-    "筛选": "1",
-    "类型": "动作片$6#喜剧片$7#爱情片$8#科幻片$9#惊恐片$10#战争片$11#悬疑片$20#剧情片$12#纪录片$21#预告片$36||国产剧$13#热短剧$23#港台剧$16#日韩剧$14||空||空||精品日韩$33#精品国产$34#欧美激情$35#网曝吃瓜$37",
-    "剧情": "",
-    "剧情值": "*",
-    "地区": "",
-    "地区值": "*",
-    "年份": "",
-    "年份值": "*",
-    "语言": "",
-    "语言值": "*",
-    "字母": "A&B&C&D&E&F&G&H&I&J&K&L&M&N&O&P&Q&R&S&T&U&V&W&X&Y&Z&0-9",
-    "字母值": "*",
-    "排序": "时间&人气&评分",
-    "排序值": "time&hits&score"
-}
-        },      
+  
         
         {
             "key": "哈哈(3)",
@@ -352,39 +250,7 @@
             }
         },    
         
-           {
-            "key": "热剧网",
-            "name": "🌈热剧┃影视",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "jar": "./lib/xyqxbpq.jar",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": {
-                "请求头": "User-Agent$MOBILE_UA",
-                "编码": "UTF-8",
-                "简介": "简介：</span>&&</p>",
-                "二次截取": "class=\"myui-vodlist clearfix\"&&</ul>",
-                "数组": "lazyload\"&&</a>",
-                "标题": "title=\"&&\"",
-                "图片": "data-original=\"&&\"",
-                "副标题": "right\">&&</span>",
-                "链接": "href=\"&&\"",
-                "播放数组": "list sort-list&&</ul>",
-                "播放列表": "<a&&a>",
-                "播放链接": "href=\"&&\"",
-                "播放标题": ">&&</",
-                "线路数组": "href=\"\\#playlist&&h3>",
-                "线路标题": ">&&</a >",
-                "跳转播放链接": "var player_*\"url\":\"&&\"",
-                "主页url": "https://www.edelholz.cn/",
-                "分类url": "https://www.edelholz.cn/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html",
-                "分类": "电影$dianying#电视剧$dianshiju#综艺$zongyi#动漫$dongman#动画片$donghuapian#邵氏电影$shaoshidianying#短剧$duanju",
-                "类型": "动作片$dongzuopian#喜剧片$xijupian#爱情片$aiqingpian#科幻片$kehuanpian#恐怖片$kongbupian#剧情片$juqingpian#战争片$zhanzhengpian#纪录片$jilupian||国产剧$guochanju#香港剧$xianggangju#台湾剧$taiwanju#日本剧$ribenju#韩国剧$hanguoju#泰国剧$taiguoju#欧美剧$oumeiju#海外剧$haiwaiju||大陆综艺$daluzongyi#港台综艺$gangtaizongyi#日韩综艺$rihanzongyi#欧美综艺$oumeizongyi||国产动漫$guochandongman#港台动漫$gangtaidongman#日韩动漫$rihandongman#欧美动漫$oumeidongman#海外动漫$haiwaidongman||空||空||女频恋爱$nvpinlianai#反转爽剧$fanzhuanshuangju#年代穿越$niandaichuanyue#古装仙侠$guzhuangxianxia#现代都市$xiandaidushi#脑洞悬疑$naodongxuanyi"
-            }
-        },     
-        
+           
               
            {
             "key": "全视钱频TV",
@@ -569,92 +435,10 @@
       "ext": "./lib/2400部恐怖电影.js"
     },
    
-        {
-            "key": "蒜瓣影视",
-            "name": "🧄蒜瓣┃影视",
-            "type": 3,
-            "jar": "./lib/xyqxbpq.jar",
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": {
-                "播放数组": "class=\"clearfix&&</ul>",
-                "播放列表": "<a&&a>",
-                "播放链接": "href=\"&&\"",
-                "播放标题": ">&&</",
-                "线路数组": "class=\"mod-head clearfix&&</div>",
-                "线路标题": ">&&</span>[不包含:猜你喜欢]",
-                "跳转播放链接": "var player_*\"url\":\"&&\"",
-                "分类url": "https://m.suanban.vip/shaixuan/{cateId}--------{catePg}---{year}.html",
-                "分类": "电影$1#电视剧$2#动漫$4#动画电影$32",
-                "类型": "动作片$6#喜剧片$7#爱情片$8#科幻片$9#恐怖片$10#战争片$12#剧情片$11#伦理片$23#4k超清$38#邵氏老电影$33#记录片$34||国产剧$13#韩剧$15#美剧$16#港剧$14#台剧$21#泰剧$22#日剧$20#海外剧$35#爽文短剧$37||空||空"
-            }
-        },
         
      
-         {
-            "key": "金佩影视",
-            "name": "🥇金佩┃影视",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "jar": "./lib/xyqxbpq.jar",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": {
-                "请求头": "User-Agent$MOBILE_UA",
-                "编码": "UTF-8",
-                "图片代理": "0",
-                "直接播放": "0",
-                "分类url": "http://www.sitanfu.net/show/{cateId}-{area}-------{catePg}---{year}.html",
-                "分类": "电影$1#电视剧$2#综艺$3#动漫$4",
-                "类型": "动作片$7#喜剧片$8#爱情片$9#科幻片$10#恐怖片$11#剧情片$12#犯罪片$29#战争片$13||国产剧$14#港剧$15#台湾剧$16#韩剧$17#日剧$18#泰剧$31#欧美剧$19#海外剧$20||大陆综艺$21#日韩综艺$22#港台综艺$23#欧美综艺$24||国产动漫$25#日本动漫$26#欧美动漫$27#海外动漫$28",
-                "二次截取": "class=\"WwSyxf clearfix&&</ul>",
-                "数组": "video-pic loading&&</a>",
-                "标题": "title=\"&&\"",
-                "图片": "url(\\&quot;&&\\&quot",
-                "副标题": "text-bg-r\">&&</span>",
-                "链接": "href=\"&&\"",
-                "播放二次截取": "",
-                "播放数组": "playlist&&</ul>",
-                "倒序": "0",
-                "播放列表": "<a&&/a>",
-                "播放标题": "html\"&&<",
-                "播放链接": "href=\"&&\"",
-                "线路数组": "data-toggle=\"tab&&</li>",
-                "线路标题": ">&&</a>",
-                "跳转播放链接": "var player_*\"url\":\"&&\""
-            }
-        },       
-        {
-            "key": "快影视",
-            "name": "⏩️快快┃影视",
-            "type": 3,
-            "api": "csp_XBPQ",
-             "jar": "./lib/xyqxbpq.jar",
-     
-            "ext": {
-                "请求头": "User-Agent$MOBILE_UA",
-                "编码": "UTF-8",
-                "主页url": "https://m.kuaiys.com",
-                "防丢失": "https://www.kuaiys.com/",
-                "数组": "lazyload&&</a>",
-                "标题": "title=\"&&\"",
-                "图片": "data-original=\"&&\"",
-                "副标题": "right\">&&</span>",
-                "链接": "href=\"&&\"",
-                "播放数组": "list scrollbar sort-list clearfix&&</ul>",
-                "播放列表": "<a&&a>",
-                "播放链接": "href=\"&&\"",
-                "播放标题": ">&&</",
-                "线路数组": "href=\"\\#playlist&&a>",
-                "线路标题": ">&&</",
-                "分类url": "https://m.kuaiys.com/search.php?page={catePg}&searchtype=5&order={by}&tid={cateId}&area={area}&year={year}&letter={letter}&yuyan={lang}&state=&money=&ver=&jq={class}",
-                "分类": "电影$1#剧集$2#综艺$3#动漫$4#短剧$30",
-                "类型": "动作片$5#爱情片$6#科幻片$7#恐怖片$8#战争片$9#喜剧片$10#纪录片$11#剧情片$12||大陆剧$13#港台剧$14#欧美剧$15#日韩剧$16#海外剧$29||空||空||空||空"
-            }
-        },
+         
+        
 
                         
 {"key":"玩偶","name":"👽玩偶┃影视","type":3,"api":"csp_WoGG","searchable":1,"quickSearch":1,"changeable":0, "ext": {"Cloud-drive":"tvfan/Cloud-drive.txt","from":"4k|auto","siteUrl":"https://www.wogg.net/","danMu":"弹"}},
