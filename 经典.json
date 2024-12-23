@@ -32,7 +32,17 @@
  {"key":"csp_TiaTian","name":"🐸奇观┃影院","type":3,"api":"csp_Qiyou",
  "jar": "./Yoursmile.jar",
 "searchable":1,"quickSearch":1,"filterable":1}, 
-
+{
+            "key": "哈哈白(3)",
+            "name": "👻素白白┃影视",
+            "type": 3,
+            "api":"csp_XBPQ",
+            "jar":"./xyqxbpq.jar",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext":"./素白白.json"
+                    },        
 {"key":"csp_Jpys","name":"🥇金牌┃看看","type":3,"api":"csp_Jpys",
  "jar": "./Yoursmile.jar",
 "playerType":2,"searchable":1,"quickSearch":1,"changeable":1},
