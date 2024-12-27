@@ -43,6 +43,18 @@
             "filterable": 1,
             "ext":"./素白白.json"
                     }, 
+{
+            "key": "全能影视",
+            "name": "🌞全能┃影视",
+            "type": 3,
+            "api":"csp_XBPQ",
+            "jar":"./xyqxbpq.jar",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext":"./全能影视.json"
+                    }, 
+
     {
             "key": "哈哈白麦子(3)",
             "name": "✨麦穗┃影视",
